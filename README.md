@@ -54,51 +54,52 @@
       <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell" />
     </td>
     <td width="50%" valign="top">
-      <h3>🌊 <a href="https://github.com/seokho94/jetstream">Jetstream</a></h3>
-      <i>The world, zoomed out.</i><br>
-      헤드라인을 더 쌓는 대신, 그 아래에 흐르는 <b>뉴스의 해류</b>와 그 방향을 보여주는 서비스.
-      수집 · 정규화 · 클러스터링 · 모멘텀까지 이어지는 데이터 파이프라인.<br><br>
+      <h3>🏃 <a href="https://play.google.com/store/apps/details?id=com.neballo.runtrip&hl=ko">Run Trip</a> <sub>🔒 Private</sub></h3>
+      『2026 관광데이터 활용 공모전』 출품작. 여행지에서 러닝 코스를 발견하고, 달릴수록 전국 지도가 채워지는 <b>관광 × 러닝 플랫폼</b>.
+      4인 팀이 Android 앱 · 서버 · 데이터 수집기를 모노레포로 함께 만들었어요.<br><br>
+      <a href="https://play.google.com/store/apps/details?id=com.neballo.runtrip&hl=ko"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play에서 보기" /></a>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📈 PulseBot <sub>🔒 Private</sub></h3>
+      빗썸 거래소 기반 <b>실시간 암호화폐 자동매매</b> 시스템.
+      거래량 상위 50개 종목을 WebSocket으로 지켜보며, RSI · MACD · 거래량 · MA20 스코어링으로 자동 매수/매도해요.<br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛠️ set-claude <sub>🔒 Private</sub></h3>
+      나만의 <b>바이브코딩 세팅 설치기</b>.
+      CLAUDE.md, <code>.claude/</code> 규칙 · 스킬 · 훅, <code>docs/</code> 구조를 어떤 프로젝트에든 한 번에 설치하고,
+      템플릿이 바뀌면 프로젝트에서 고친 파일은 지키면서 갱신해요.<br><br>
+      <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell" />
+      <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🕹️ <a href="https://github.com/seokho94/hongs-arcade">Hong's Arcade</a></h3>
-      여럿이 함께 즐기는 <b>Socket.IO 멀티 미니게임</b> 플랫폼 — 캐치마인드 · 눈치게임 · 스피드퀴즈.
-      그리고 꼴찌가 커피를 쏘는 동물 경주 게임 <b>커피런</b> ☕<br><br>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎨 <a href="https://github.com/seokho94/color-palette-helper">Color Palette Helper</a></h3>
-      웹 UI를 위한 <b>색상 조합 추천</b> 서비스.
-      Material Design 3 톤 팔레트, WCAG 대비 자동 검사, 이미지 색 추출, 10가지 이상의 내보내기 형식.<br><br>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/seokho94/large-json-viewer">OTEL JSON Viewer</a></h3>
-      OpenTelemetry Collector가 남긴 <b>대용량 JSON</b>을 평탄화해서 표로 보여주는 웹 뷰어.
-      <code>resourceMetrics → metrics → dataPoints</code> 계층을 한눈에.<br><br>
+      <h3>🪄 Wingardium Leviosa <sub>🔒 Private</sub></h3>
+      웹캠 하나로 <b>손을 인식해 마우스를 조작</b>하는 Windows 프로그램.
+      손을 움직이면 커서가 따라오고, 주먹을 쥐면 멈추고, 손가락을 들었다 내려 클릭 · 드래그해요.<br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-      <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+      <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white" alt="MediaPipe" />
+      <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6 (Qt)" />
     </td>
     <td width="50%" valign="top">
-      <h3>🗡️ <a href="https://github.com/seokho94/PORTFOLIO">Portfolio</a></h3>
-      처음 만들었던 것들 — Unity 게임 <b>DarkestLive</b>, JS 로또 추첨기, Python 미로탈출 게임과 가상화폐 거래, R 지도 시각화.<br><br>
-      <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <h3>📰 Disclosure Worker <sub>🔒 Private</sub></h3>
+      DART 전자공시를 모아 <b>Claude로 실적 공시를 분석</b>하고 텔레그램으로 알려주는 워커.
+      재무지표 추출, 전분기 · 전년 대비 계산, 긍정/부정 판정까지 10분마다 자동으로 돌아가요.<br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R" />
+      <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery" />
+      <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" />
+      <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
     </td>
   </tr>
 </table>
