@@ -51,7 +51,6 @@
       슬래시 명령어로 심고 · 팔고 · 투자하고, <code>when … do …</code> 규칙으로 농장을 자동화해요.
       작물 10종, 계절, 매일 바뀌는 시세, 프레스티지까지.<br><br>
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
-      <img src="https://img.shields.io/badge/.NET_Framework_4.8-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Framework 4.8" />
       <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell" />
     </td>
     <td width="50%" valign="top">
