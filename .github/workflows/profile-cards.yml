@@ -1,0 +1,51 @@
+# 프로필 README의 Activity / Languages 카드와 기여 그래프 뱀을 매일 새로 그려서
+# output 브랜치에 올린다. README는 raw.githubusercontent.com/.../output/*.svg 를 참조한다.
+name: profile cards
+
+on:
+  schedule:
+    - cron: "7 15 * * *" # 매일 00:07 KST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/profile_cards.py
+      - .github/workflows/profile-cards.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Activity / Languages 카드
+        run: python3 scripts/profile_cards.py dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+
+      - name: 기여 그래프 뱀
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#db2777&color_dots=#ebedf0,#ddd6fe,#c4b5fd,#a78bfa,#7c5cff
+            dist/snake-dark.svg?color_snake=#f472b6&color_dots=#161b22,#2e2a5a,#4c3d99,#7c5cff,#b9a6ff
+
+      - name: output 브랜치에 올리기
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+          commit_message: "chore: update profile cards"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
