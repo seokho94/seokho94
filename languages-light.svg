@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="seokho94's most used languages">
+<title>seokho94's most used languages</title>
+<style>
+  text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif;fill:#1e2032}
+  .mono{font-family:ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,Menlo,monospace}
+  .lbl{font-size:11px;font-weight:600;letter-spacing:1.6px;fill:#6a6e8c}
+  .muted{fill:#6a6e8c}
+  .fade{animation:fade .7s ease-out both}
+  .grow{animation:grow .9s cubic-bezier(.2,.8,.2,1) both;transform-box:fill-box;transform-origin:50% 100%}
+  .wide{animation:wide 1s cubic-bezier(.2,.8,.2,1) both;transform-box:fill-box;transform-origin:0 50%}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes wide{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @media (prefers-reduced-motion:reduce){.fade,.grow,.wide{animation:none}}
+</style>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#e0459b"/>
+  </linearGradient>
+  <linearGradient id="gs" x1="24" y1="0" x2="456" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#e0459b"/>
+  </linearGradient>
+</defs>
+<rect x=".5" y=".5" width="479" height="219" rx="14" fill="#ffffff" stroke="#e4e2f3"/>
+
+<text x="24" y="36" class="lbl mono">TOP LANGUAGES</text>
+<text x="456" y="36" text-anchor="end" class="lbl mono">10 PUBLIC REPOS</text>
+<clipPath id="bar"><rect x="24" y="58" width="432" height="12" rx="6"/></clipPath>
+<g clip-path="url(#bar)"><g class="wide"><rect x="24" y="58" width="432" height="12" fill="#efedf8"/>
+<rect x="24.00" y="58" width="123.40" height="12" fill="#3178c6"/>
+<rect x="149.40" y="58" width="119.59" height="12" fill="#7355dd"/>
+<rect x="270.99" y="58" width="75.69" height="12" fill="#3572A5"/>
+<rect x="348.68" y="58" width="42.16" height="12" fill="#663399"/>
+<rect x="392.85" y="58" width="25.45" height="12" fill="#b07219"/>
+<rect x="420.29" y="58" width="33.71" height="12" fill="#8b8fa8"/>
+</g></g>
+<g class="fade" style="animation-delay:0.20s"><circle cx="29.0" cy="103" r="5" fill="#3178c6"/><text x="42.0" y="108" font-size="14" font-weight="600">TypeScript</text><text x="228.0" y="108" font-size="12.5" text-anchor="end" class="muted mono">29.0%</text><rect x="24.0" y="117" width="204.0" height="3" rx="1.5" fill="#efedf8"/><rect x="24.0" y="117" width="204.0" height="3" rx="1.5" fill="#3178c6" class="wide" style="animation-delay:0.30s"/></g>
+<g class="fade" style="animation-delay:0.28s"><circle cx="257.0" cy="103" r="5" fill="#7355dd"/><text x="270.0" y="108" font-size="14" font-weight="600">C#</text><text x="456.0" y="108" font-size="12.5" text-anchor="end" class="muted mono">28.1%</text><rect x="252.0" y="117" width="204.0" height="3" rx="1.5" fill="#efedf8"/><rect x="252.0" y="117" width="197.8" height="3" rx="1.5" fill="#7355dd" class="wide" style="animation-delay:0.38s"/></g>
+<g class="fade" style="animation-delay:0.36s"><circle cx="29.0" cy="141" r="5" fill="#3572A5"/><text x="42.0" y="146" font-size="14" font-weight="600">Python</text><text x="228.0" y="146" font-size="12.5" text-anchor="end" class="muted mono">18.0%</text><rect x="24.0" y="155" width="204.0" height="3" rx="1.5" fill="#efedf8"/><rect x="24.0" y="155" width="126.4" height="3" rx="1.5" fill="#3572A5" class="wide" style="animation-delay:0.46s"/></g>
+<g class="fade" style="animation-delay:0.44s"><circle cx="257.0" cy="141" r="5" fill="#663399"/><text x="270.0" y="146" font-size="14" font-weight="600">CSS</text><text x="456.0" y="146" font-size="12.5" text-anchor="end" class="muted mono">10.2%</text><rect x="252.0" y="155" width="204.0" height="3" rx="1.5" fill="#efedf8"/><rect x="252.0" y="155" width="71.8" height="3" rx="1.5" fill="#663399" class="wide" style="animation-delay:0.54s"/></g>
+<g class="fade" style="animation-delay:0.52s"><circle cx="29.0" cy="179" r="5" fill="#b07219"/><text x="42.0" y="184" font-size="14" font-weight="600">Java</text><text x="228.0" y="184" font-size="12.5" text-anchor="end" class="muted mono">6.4%</text><rect x="24.0" y="193" width="204.0" height="3" rx="1.5" fill="#efedf8"/><rect x="24.0" y="193" width="44.6" height="3" rx="1.5" fill="#b07219" class="wide" style="animation-delay:0.62s"/></g>
+<g class="fade" style="animation-delay:0.60s"><circle cx="257.0" cy="179" r="5" fill="#8b8fa8"/><text x="270.0" y="184" font-size="14" font-weight="600">Other</text><text x="456.0" y="184" font-size="12.5" text-anchor="end" class="muted mono">8.3%</text><rect x="252.0" y="193" width="204.0" height="3" rx="1.5" fill="#efedf8"/><rect x="252.0" y="193" width="58.1" height="3" rx="1.5" fill="#8b8fa8" class="wide" style="animation-delay:0.70s"/></g>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="seokho94's GitHub activity">
+<title>seokho94's GitHub activity</title>
+<style>
+  text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif;fill:#e7e8f7}
+  .mono{font-family:ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,Menlo,monospace}
+  .lbl{font-size:11px;font-weight:600;letter-spacing:1.6px;fill:#8a8fb3}
+  .muted{fill:#8a8fb3}
+  .fade{animation:fade .7s ease-out both}
+  .grow{animation:grow .9s cubic-bezier(.2,.8,.2,1) both;transform-box:fill-box;transform-origin:50% 100%}
+  .wide{animation:wide 1s cubic-bezier(.2,.8,.2,1) both;transform-box:fill-box;transform-origin:0 50%}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes wide{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @media (prefers-reduced-motion:reduce){.fade,.grow,.wide{animation:none}}
+</style>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+  </linearGradient>
+  <linearGradient id="gs" x1="24" y1="0" x2="456" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+  </linearGradient>
+</defs>
+<rect x=".5" y=".5" width="479" height="219" rx="14" fill="#12141f" stroke="#272b44"/>
+
+<text x="24" y="36" class="lbl mono">ACTIVITY</text>
+<text x="456" y="36" text-anchor="end" class="lbl mono">SINCE 2017</text>
+<g class="fade"><text x="22" y="94" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#g)" style="fill:url(#g)">830</text>
+<text x="24" y="117" font-size="13" class="muted">지난 1년간의 기여</text></g>
+<g class="fade" style="animation-delay:0.15s"><text x="214" y="84" font-size="22" font-weight="700">1,139<tspan font-size="12" font-weight="500" class="muted" dx="2"></tspan></text><text x="214" y="106" font-size="12" class="muted">전체 기여</text></g>
+<g class="fade" style="animation-delay:0.25s"><text x="302" y="84" font-size="22" font-weight="700">3<tspan font-size="12" font-weight="500" class="muted" dx="2">일</tspan></text><text x="302" y="106" font-size="12" class="muted">현재 연속</text></g>
+<g class="fade" style="animation-delay:0.35s"><text x="390" y="84" font-size="22" font-weight="700">10<tspan font-size="12" font-weight="500" class="muted" dx="2">일</tspan></text><text x="390" y="106" font-size="12" class="muted">최장 연속</text></g>
+<rect x="25.5" y="190" width="5.1" height="2" rx="1" fill="#1f2236"/>
+<rect x="33.7" y="190" width="5.1" height="2" rx="1" fill="#1f2236"/>
+<rect x="41.9" y="190" width="5.1" height="2" rx="1" fill="#1f2236"/>
+<rect x="50.0" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.336s"/>
+<rect x="58.2" y="190" width="5.1" height="2" rx="1" fill="#1f2236"/>
+<rect x="66.3" y="190" width="5.1" height="2" rx="1" fill="#1f2236"/>
+<rect x="74.5" y="190" width="5.1" height="2" rx="1" fill="#1f2236"/>
+<rect x="82.6" y="190" width="5.1" height="2" rx="1" fill="#1f2236"/>
+<rect x="90.8" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.396s"/>
+<rect x="98.9" y="187.0" width="5.1" height="5.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.408s"/>
+<rect x="107.1" y="185.3" width="5.1" height="6.7" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.420s"/>
+<rect x="115.2" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.432s"/>
+<rect x="123.4" y="190" width="5.1" height="2" rx="1" fill="#1f2236"/>
+<rect x="131.5" y="190" width="5.1" height="2" rx="1" fill="#1f2236"/>
+<rect x="139.7" y="190" width="5.1" height="2" rx="1" fill="#1f2236"/>
+<rect x="147.8" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.480s"/>
+<rect x="156.0" y="179.6" width="5.1" height="12.4" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.492s"/>
+<rect x="164.1" y="181.6" width="5.1" height="10.4" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.504s"/>
+<rect x="172.3" y="187.3" width="5.1" height="4.7" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.516s"/>
+<rect x="180.4" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.528s"/>
+<rect x="188.6" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.540s"/>
+<rect x="196.7" y="187.0" width="5.1" height="5.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.552s"/>
+<rect x="204.9" y="188.0" width="5.1" height="4.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.564s"/>
+<rect x="213.0" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.576s"/>
+<rect x="221.2" y="188.6" width="5.1" height="3.4" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.588s"/>
+<rect x="229.3" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.600s"/>
+<rect x="237.5" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.612s"/>
+<rect x="245.6" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.624s"/>
+<rect x="253.8" y="187.3" width="5.1" height="4.7" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.636s"/>
+<rect x="261.9" y="183.3" width="5.1" height="8.7" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.648s"/>
+<rect x="270.1" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.660s"/>
+<rect x="278.2" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.672s"/>
+<rect x="286.4" y="187.3" width="5.1" height="4.7" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.684s"/>
+<rect x="294.5" y="173.9" width="5.1" height="18.1" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.696s"/>
+<rect x="302.7" y="177.9" width="5.1" height="14.1" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.708s"/>
+<rect x="310.8" y="188.6" width="5.1" height="3.4" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.720s"/>
+<rect x="319.0" y="175.6" width="5.1" height="16.4" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.732s"/>
+<rect x="327.1" y="168.2" width="5.1" height="23.8" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.744s"/>
+<rect x="335.3" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.756s"/>
+<rect x="343.4" y="187.3" width="5.1" height="4.7" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.768s"/>
+<rect x="351.6" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.780s"/>
+<rect x="359.7" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.792s"/>
+<rect x="367.9" y="186.0" width="5.1" height="6.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.804s"/>
+<rect x="376.0" y="140.0" width="5.1" height="52.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.816s"/>
+<rect x="384.2" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.828s"/>
+<rect x="392.3" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.840s"/>
+<rect x="400.5" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.852s"/>
+<rect x="408.6" y="190" width="5.1" height="2" rx="1" fill="#1f2236"/>
+<rect x="416.8" y="186.0" width="5.1" height="6.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.876s"/>
+<rect x="424.9" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.888s"/>
+<rect x="433.1" y="189.0" width="5.1" height="3.0" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.900s"/>
+<rect x="441.2" y="176.9" width="5.1" height="15.1" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.912s"/>
+<rect x="449.4" y="172.5" width="5.1" height="19.5" rx="1.5" fill="url(#gs)" class="grow" style="animation-delay:0.924s"/>
+<text x="24" y="209" font-size="10" class="muted mono">52주 전</text>
+<text x="456" y="209" font-size="10" text-anchor="end" class="muted mono">이번 주</text>
+</svg>
